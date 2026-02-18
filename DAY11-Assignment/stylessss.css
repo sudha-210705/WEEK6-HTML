@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+nav{
+  background-image: url("../assets/pexels-pixabay-57416.jpg");
+  background-size: cover;       
+  background-position: center;   
+  background-repeat: no-repeat;  
+  height: 300px;               
+  display: flex;
+  flex-direction: column;
+  justify-content: center;      
+  align-items: center; 
+  gap: 20px;         
+}
+nav button{
+    background-color: orange;
+}
+
+.parent{
+        display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+    gap:60px;
+}
+.row{
+        width:40%;
+}
+.row p{
+    line-height:1.6;
+    color:rgb(85, 85, 85);
+}
+.row1{
+       width:50%;
+}
+.row1 img{
+      width:100%;
+    display:block;
+}
+.tourism{
+    padding:80px;
+    text-align:center;
+}
+
+
+
+
+
+
+.tour-card{
+    width:250px;             
+    background:#f3f3f3;
+    padding:40px 20px;
+    border-radius:8px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+
+.tour-card img{
+    width:80px;
+    margin-bottom:15px;
+}
+
+
+.tour-card p{
+    color:#ff8c00;
+    font-weight:600;
+}
+
+
+footer{
+    margin-top: 20px;
+    text-align: center;
+}
+footer a{
+    text-decoration: none;
+    align-items: center;
+    margin-top: 30px;
+
+}

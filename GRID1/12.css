@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    width: 100%;
+  max-width: 700px;
+    height: 900px;
+    margin: auto;
+margin-top: 100px;
+    border: 1px solid black;
+    /* make parent grid container */
+    display: grid;
+    /* decide no. of columns and rows */
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-template-rows:1fr 1fr 1fr ;
+    gap: 10px;
+}
+.child1{
+    display: flex;
+      grid-column: 1/3;
+    grid-row: 1/2;
+    background-color:wheat;
+    justify-content: space-between;
+    padding: 20px;
+
+
+
+
+}
+.child1 img{
+    grid-column: 2;
+
+}
+.child1 p{
+    width: 100%;
+    padding: 30px ;
+}
+.child2{
+line-height: 20px;
+    grid-column: 3/5;
+    grid-row: 1/2;
+    background-color:whitesmoke;
+    text-align: center;
+    gap: 30px;
+
+}
+.child2 h2{
+    margin-top: 20px;
+}
+.child3{
+display: block;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color:red;
+align-items: center;
+text-align: center;
+}
+.child4{
+  
+    grid-column: 2/4;
+    grid-row: 2/3;
+    background-color:whitesmoke;
+    padding: 20px;
+    gap: 20px;
+}
+.child5{
+  text-align: center;
+    grid-column: 4/5;
+    grid-row: 2/4;
+    background-color:purple;
+    align-items: center;
+  
+}
+.child6{
+
+  display: block;
+    grid-column: 1/2;
+    grid-row: 3/4;
+    background-color:whitesmoke;
+align-items: center;
+    text-align: center;
+}
+.cardd img{
+    margin-top: 70px;
+}
+.child7{
+  
+    grid-column: 2/4;
+    grid-row: 3/4;
+    background-color:lightgreen;
+    align-items: center;
+    text-align: center;
+}
+.child7 button{
+  
+   display: flex;
+    margin-top: 20px;
+
+}
+.card{
+    border-radius: 10px;
+}
+.card img{
+    height: 200px;
+    margin-top: 30px;
+
+}
+.card button{
+    margin-top: 5px;
+    margin-left: 10px;
+}
+.p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+
+
+

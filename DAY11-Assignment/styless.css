@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+h3{
+    padding:10px;
+    background-color:whitesmoke;
+       color:red;
+}
+
+
+nav{
+    display:flex;                 
+    align-items:center;
+    justify-content:space-between;
+    background-color:red;
+    padding:50px;
+}
+
+
+.nav-text{
+    display:flex;
+    flex-direction:column;
+    color:white;
+    max-width:500px;
+}
+
+
+.logo{
+    width:250px;
+}
+
+
+.row{
+    display:flex;
+}
+
+.code{
+    flex:1;
+    padding:60px;
+    background-color:brown;
+    color:white;
+    border-left:3px solid red;
+}
+
+
+
